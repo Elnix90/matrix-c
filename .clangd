@@ -1,0 +1,43 @@
+CompileFlags:
+  Add:
+    - -xc
+    - -std=gnu17
+    - -Wall
+    - -Wextra
+    - -Wshadow
+    - -Wconversion
+    - -Wsign-conversion
+    - -Wdouble-promotion
+    - -Wformat=2
+    - -Wnull-dereference
+    - -Wcast-qual
+    - -Wcast-align
+    - -Wstrict-prototypes
+    - -Wmissing-declarations
+    - -Wold-style-definition
+    - -Wredundant-decls
+    - -Wundef
+    - -Wimplicit-fallthrough
+    - -Wuninitialized
+    - -Wunused
+    - -I.
+    - -I./include
+    - -I./lib/include
+
+Diagnostics:
+  MissingIncludes: Strict
+  UnusedIncludes: Strict
+  ClangTidy:
+    Add:
+      - bugprone-*
+      - clang-analyzer-*
+      - performance-*
+    Remove:
+      - readability-magic-numbers
+      - readability-identifier-length
+
+Completion:
+  HeaderInsertion: IWYU
+
+Style:
+  QuotedHeaders: ["src/.*"]

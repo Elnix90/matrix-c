@@ -1,0 +1,32 @@
+# valgrind artifacts
+vgcore.*
+
+# C tests tools artifacts
+*.gcda
+*.gcno
+unit_tests
+
+# Tests coverage artifacts
+eca_lb
+eca_lc
+
+# Compilation artifatcs
+*.o
+
+# Jetbrains IDEs mess
+.idea
+
+# The compiled lib
+libmy.a
+
+# Compiled binary
+matrix
+
+# projects pdf
+docs/
+
+# Generated with bear -- make re
+compile_commands.json
+
+# TODO
+TODO.md
